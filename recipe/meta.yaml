@@ -1,5 +1,5 @@
 {% set name = "bssunfold" %}
-{% set version = "0.33.0" %}
+{% set version = "0.34.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/bssunfold-{{ version }}.tar.gz
-  sha256: 7ba47b20e16fbc861d85d879e5315cb85f3f9a38803b64d15d4bd99686bff141
+  sha256: 62fe98f68d6ecada9d0eb0939c39ef52f58494b0bf51f9ea7c82e36757453550
 
 build:
   entry_points:
